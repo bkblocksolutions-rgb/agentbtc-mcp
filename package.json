@@ -1,0 +1,64 @@
+{
+  "name": "agentbtc-mcp",
+  "version": "1.0.0",
+  "description": "BYON Bitcoin payments for AI agents via Model Context Protocol. The world's first Lightning MCP server for Claude Desktop.",
+  "main": "index.js",
+  "bin": {
+    "agentbtc-mcp": "./bin/agentbtc-mcp.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "setup": "node bin/setup.js",
+    "claude": "node bin/claude-setup.js",
+    "test": "node bin/test-connection.js",
+    "prepublishOnly": "echo 'Ready to publish AgentBTC MCP Server'"
+  },
+  "keywords": [
+    "bitcoin",
+    "lightning",
+    "mcp",
+    "claude",
+    "ai",
+    "agentbtc",
+    "byon",
+    "crypto",
+    "payments",
+    "model-context-protocol",
+    "claude-desktop",
+    "lightning-network",
+    "bitcoin-payments",
+    "ai-payments"
+  ],
+  "author": {
+    "name": "BK Block Solutions",
+    "email": "dev@bkblock.solutions",
+    "url": "https://bkblock.solutions"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentbtc/mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agentbtc/mcp-server/issues"
+  },
+  "homepage": "https://agentbtc.io",
+  "type": "module",
+  "files": [
+    "index.js",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "funding": {
+    "type": "lightning",
+    "url": "lightning:agentbtc@getalby.com"
+  }
+}

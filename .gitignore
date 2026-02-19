@@ -1,0 +1,9 @@
+node_modules/
+*.tgz
+.DS_Store
+.env
+mcp_config.json
+__pycache__/
+*.pyc
+server.py
+__init__.py

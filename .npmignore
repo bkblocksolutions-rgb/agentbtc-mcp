@@ -1,0 +1,48 @@
+# NPM ignore file for AgentBTC MCP Server
+
+# Development files
+*.log
+.DS_Store
+.env*
+.vscode/
+.idea/
+
+# Testing
+test/
+tests/
+*.test.js
+coverage/
+
+# Documentation (keep README.md)
+docs/
+examples/
+
+# Build artifacts  
+dist/
+build/
+*.tgz
+
+# Git
+.git/
+.gitignore
+
+# Python files (we have a Python backup)
+*.py
+__pycache__/
+*.pyc
+
+# Local config
+mcp_config.json
+config.json
+
+# Node modules (will be installed by user)
+# Keep package-lock.json for reproducible builds
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
